@@ -1,0 +1,13 @@
+Como rodar o arquivo 
+1 Abra o terminal na pasta do projeto.
+2 Execute o arquivo principal:
+O menu será exibido no terminal. Escolha a opção desejada:
+3  Siga as instruções na tela para cadastrar, atualizar ou remover estudantes.
+ Funcionalidades
+Listar estudantes com nome, idade e média das notas.
+Adicionar novo estudante com notas.
+Atualizar informações de um estudante.
+Deletar estudante pelo índice.
+Observações
+Todos os dados são armazenados em memória (não há banco de dados). Ao encerrar o programa, os dados voltam ao estado inicial do arquivo data.js.
+Índices são utilizados para atualizar ou deletar estudantes.
